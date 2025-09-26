@@ -1,0 +1,176 @@
+.visual #header .box a:hover {
+    background-color: #fff;
+    color: red;
+    animation-duration: 0.5s;
+    animation-name: ani;
+}
+.visual #header .box a:not(:hover) {
+    background-color: transparent;
+    color: white;
+    animation-duration: 0.5s;
+    animation-name: anii;
+}
+@keyframes ani {
+    0% {
+        background-color: transparent;
+        color: #fff;
+    }
+    100% {
+        background-color: #fff;
+        color: red;
+    }
+}
+@keyframes anii {
+    0% {
+        background-color: #fff;
+        color: red;
+    }
+    100% {
+        background-color: transparent;
+        color: #fff;
+    }
+}
+/* .visual #header .box a:hover {
+    background-color: #fff;
+    color: red;
+    animation-duration: 0.5s;
+    animation-name: ani;
+}
+.visual #header .box a:not(:hover) {
+    background-color: transparent;
+    color: white;
+    animation-duration: 0.5s;
+    animation-name: anii;
+}
+@keyframes ani {
+    0% {
+        background-color: transparent;
+        color: #fff;
+    }
+    100% {
+        background-color: #fff;
+        color: red;
+    }
+}
+@keyframes anii {
+    0% {
+        background-color: #fff;
+        color: red;
+    }
+    100% {
+        background-color: transparent;
+        color: #fff;
+    }
+} */
+@keyframes plus {
+    0% {
+        transform: rotate(0deg) scale(0);
+    }
+    100% {
+        transform: rotate(-90deg) scale(0.9);
+    }
+}
+#container .content .inner .con .con1 li:hover .minicon {
+    animation: minicon 0.3s linear forwards;
+}
+#container .content .inner .con .con1 li:not(:hover) .minicon {
+    animation: minicon2 0.3s linear forwards;
+}
+@keyframes minicon {
+    0% {
+        opacity: 0;
+    }
+
+    100% {
+        opacity: 1;
+    }
+}
+@keyframes minicon2 {
+    0% {
+        opacity: 1;
+    }
+
+    100% {
+        opacity: 0;
+    }
+}
+@keyframes bt1 {
+    0% {
+        transform: translatex(0);
+    }
+    100% {
+        transform: translatex(-10px);
+    }
+}
+@keyframes bt2 {
+    0% {
+        transform: translatex(0);
+    }
+    100% {
+        transform: translatex(10px);
+    }
+}
+.visual .ob li.on {
+    animation: cir1 5s linear 1;
+}
+
+@keyframes cir1 {
+    0% {
+        background: conic-gradient(#ffffff 0% 5%, transparent 0% 0%);
+    }
+    5% {
+        background: conic-gradient(#ffffff 0% 10%, transparent 0% 0%);
+    }
+    15% {
+        background: conic-gradient(#ffffff 0% 15%, transparent 0% 0%);
+    }
+    20% {
+        background: conic-gradient(#ffffff 0% 20%, transparent 0% 0%);
+    }
+    25% {
+        background: conic-gradient(#ffffff 0% 25%, transparent 0% 0%);
+    }
+    30% {
+        background: conic-gradient(#ffffff 0% 30%, transparent 0% 0%);
+    }
+    35% {
+        background: conic-gradient(#ffffff 0% 35%, transparent 0% 0%);
+    }
+    40% {
+        background: conic-gradient(#ffffff 0% 45%, transparent 0% 0%);
+    }
+    45% {
+        background: conic-gradient(#ffffff 0% 50%, transparent 0% 0%);
+    }
+    50% {
+        background: conic-gradient(#ffffff 0% 55%, transparent 0% 0%);
+    }
+    55% {
+        background: conic-gradient(#ffffff 0% 60%, transparent 0% 0%);
+    }
+    60% {
+        background: conic-gradient(#ffffff 0% 65%, transparent 0% 0%);
+    }
+    65% {
+        background: conic-gradient(#ffffff 0% 70%, transparent 0% 0%);
+    }
+    70% {
+        background: conic-gradient(#ffffff 0% 75%, transparent 0% 0%);
+    }
+    75% {
+        background: conic-gradient(#ffffff 0% 80%, transparent 0% 0%);
+    }
+    80% {
+        background: conic-gradient(#ffffff 0% 85%, transparent 0% 0%);
+    }
+    85% {
+        background: conic-gradient(#ffffff 0% 90%, transparent 0% 0%);
+    }
+    90% {
+        background: conic-gradient(#ffffff 0% 95%, transparent 0% 0%);
+    }
+    95%,
+    100% {
+        background: conic-gradient(#ffffff 0% 100%, transparent 0% 0%);
+    }
+}

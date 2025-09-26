@@ -1,0 +1,74 @@
+.box {
+    width: 200px;
+    height: 150px;
+    margin: 200px auto;
+    position: relative;
+    overflow: hidden;
+}
+.box a img {
+    width: 200px;
+    height: 150px;
+    margin: auto;
+}
+.box:hover .box2 {
+    animation-duration: 1s;
+    animation-timing-function: ease;
+    width: 200px;
+    height: 150px;
+    position: absolute;
+    left: 0px;
+    top: 0;
+    background: linear-gradient(#ee9ca7, #ffdde1);
+    box-sizing: border-box;
+    padding: 20px;
+    animation-name: ani;
+    cursor: pointer;
+    color: white;
+}
+.box:not(:hover) .box2 {
+    animation-duration: 1s;
+    animation-timing-function: ease;
+    width: 200px;
+    height: 150px;
+    position: absolute;
+    left: 0px;
+    top: 0;
+    background: linear-gradient(#ee9ca7, #ffdde1);
+    box-sizing: border-box;
+    padding: 20px;
+    animation-name: anii;
+    cursor: pointer;
+    color: white;
+}
+@keyframes ani {
+    0% {
+        opacity: 0;
+    }
+    100% {
+        opacity: 100%;
+    }
+}
+@keyframes anii {
+    0% {
+        opacity: 100;
+    }
+    100% {
+        opacity: 0%;
+    }
+}
+/* .box2 {
+    width: 200px;
+    height: 150px;
+    position: absolute;
+    left: 0px;
+    top: 0;
+    background: linear-gradient(#ee9ca7, #ffdde1);
+    box-sizing: border-box;
+    padding: 20px;
+    animation-name: ani;
+} */
+.box2 ul li {
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
